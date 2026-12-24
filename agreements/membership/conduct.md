@@ -1,4 +1,7 @@
-# All In For Sport's Commitment to Accountability
+---
+title: All In For Sport's Commitment to Accountability
+description: The code of conduct for All In For Sport members.
+---
 
 All In For Sport is dedicated to advancing empowerment and inclusion through sport. For us, this includes people and communities of every ethnicity, faith, religion, gender identity and expression, sexual orientation, mental health, neuro(a)typicality, physical appearance, age, disability, Indigenous status, and level of experience.
 
