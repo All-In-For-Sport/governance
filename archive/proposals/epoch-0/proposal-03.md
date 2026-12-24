@@ -1,8 +1,7 @@
 ---
+title: "Proposal 03: Implement governance structure for AIFS"
 description: Proposal by yeoro.eth to implement a preliminary governance structure for AIFS
 ---
-
-# Proposal 03: Implement governance structure for AIFS
 
 Proposed by: @Rowan
 
@@ -29,7 +28,7 @@ We are proposing to implement:
 1. Updated governance state on Github and Gitbook
 2. Updated contributor badging to implement contributor earned governance
 3. Simple proposal template/s to make it easier for community proposals to be written, improved and assessed by voters
-4. Proposal voting via snapshot&#x20;
+4. Proposal voting via snapshot
 5. Multi-sig Safe to hold initial Krause contribution and future funding (selection of multi-sig holders will be an open process)
 
 We will work towards setting up an Unincorporated, Non-profit Association (UNA) with a legal wrapper in time for the launch of the NFT mechanism but this will come in a later proposal when it is more fully developed.

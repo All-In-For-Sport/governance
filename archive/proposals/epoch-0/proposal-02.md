@@ -1,10 +1,7 @@
 ---
-description: >-
-  Proposal by @Shanny_NFT#4955 to establish a partnerships working group within
-  AIFS
+title: "Proposal 02: Set up a Partnerships Team"
+description: Proposal by @Shanny_NFT#4955 to establish a partnerships working group within AIFS.
 ---
-
-# Proposal 02: Set up a Partnerships Team
 
 **Proposed by:** @Shanny\_NFT#4955
 

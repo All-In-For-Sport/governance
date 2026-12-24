@@ -1,8 +1,7 @@
 ---
+title: "Proposal 01: Setup a Governance Team"
 description: A proposal by @Rowan to establish a governance working group within AIFS.
 ---
-
-# Proposal 01: Setup a Governance Team
 
 **Proposed by:** @Rowan (yeoro.eth)
 
@@ -31,9 +30,7 @@ This and the Sponsorship and Partnerships team proposal can hopefully evolve int
 
 ## Purpose
 
-Creating a governance team is intended to give us a coherent group of people who can work effectively on designing and implementing the governance for AIFS, in partnership with the rest of the emerging AIFS community.\
-
-
+Creating a governance team is intended to give us a coherent group of people who can work effectively on designing and implementing the governance for AIFS, in partnership with the rest of the emerging AIFS community.
 ## Design
 
 We set up a governance team in AIFS to hold conversations and make proposals about governance as AIFS evolves into its future shape.
