@@ -1,8 +1,7 @@
 ---
+title: Operational Policies
 description: Policies governing operational activities at All In For Sport
 ---
-
-# Operational Policies
 
 The Operational Policy Domain contains policies, procedures, and standards that govern the autonomous activities of the AIFS Operations Group and its constituent cells. Established through AIFSIP-04, this domain represents a distinct sphere of authority within All In For Sport's two-house governance model.
 
@@ -111,4 +110,4 @@ All operational policies are publicly available in this registry to ensure:
 * Accessibility of standards to all DAO participants
 * Consistent application of operational principles across cells
 
-Updates to operational policies are documented in the DAO State Changes registry.
+Updates to operational policies are documented in the [DAO State Changes](../../archive/updates.md) registry.
