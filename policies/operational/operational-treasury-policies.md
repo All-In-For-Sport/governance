@@ -1,4 +1,7 @@
-# Operational Treasury Policies
+---
+title: Operational Treasury Policies
+description: Policies for the finances and security of AIFS operations.
+---
 
 Operational Treasury & Security Policies govern the financial and security aspects of AIFS operations. These policies establish how operational funds are managed, how revenue is shared between cells and the broader DAO infrastructure, and how financial reporting is conducted. They also set expectations for security practices, outline contribution models for sustainable funding, and establish metrics for evaluating operational success.
 
@@ -8,7 +11,11 @@ This defines the primary treasury infrastructure for operational activities and 
 
 **Policy:**
 
-> The designated smart contract for the AIFS Operations Group is a Safe Multisig located on Optimism at the address: `0xb4409fb4eA8374e2590266Bac51dF3F9756d1D51` - Each Operational Governance delegate must serve as a signer on the Safe - The security policy must require a majority of delegates to approve any transaction - Operational Governance will create an operational security policy within 6 months
+> The designated smart contract for the AIFS Operations Group is a Safe Multisig located on Optimism at the address: `0xb4409fb4eA8374e2590266Bac51dF3F9756d1D51`
+>
+> * Each Operational Governance delegate must serve as a signer on the Safe
+> * The security policy must require a majority of delegates to approve any transaction
+> * Operational Governance will create an operational security policy within 6 months
 
 ### Contribution Framework
 
@@ -16,8 +23,11 @@ This framework establishes how operational cells contribute to shared infrastruc
 
 **Policy:**
 
-> Operational cells are strongly encouraged, but not required, to contribute 10% of their revenues to Operational Governance - This voluntary contribution supports DAO-wide administrative functions and infrastructure - Cells with limited resources may propose alternative contribution arrangements - The success of AIFS depends on cells voluntarily supporting shared infrastructure
+> Operational cells are strongly encouraged, but not required, to contribute 10% of their revenues to Operational Governance
 >
+> * This voluntary contribution supports DAO-wide administrative functions and infrastructure
+> * Cells with limited resources may propose alternative contribution arrangements
+> * The success of AIFS depends on cells voluntarily supporting shared infrastructure
 > * Operational Governance will contribute to SuperBenefit as its facilitating organization:
 >   * 50% of its revenue share from cells (this is revenue already contributed by cells, nominally 5% of total cell revenue)
 >   * 5% of other revenues received directly by Operational Governance (such as grants or donations made directly to operations)

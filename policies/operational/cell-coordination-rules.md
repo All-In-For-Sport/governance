@@ -1,4 +1,7 @@
-# Cell Coordination Rules
+---
+title: Cell Coordination Rules
+description: How operational cells organize, govern themselves and collaborate within AIFS.
+---
 
 Cell Coordination Rules establish how operational cells organize, govern themselves, and collaborate within the AIFS ecosystem. These policies ensure that autonomous cells maintain alignment with AIFS values while having the freedom to pursue their initiatives effectively. They cover the structure of operational governance, requirements for new cells, transparency standards, and mechanisms for community engagement.
 

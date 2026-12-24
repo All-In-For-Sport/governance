@@ -1,22 +1,21 @@
 ---
+title: State Update Policy
 description: Policies governing updates to the AIFS governance state repository
 ---
 
-# State Update Policy
-
 ## Org Details Updates
 
-Updates to the [organization](broken-reference) directory should be made to provide current information related to All In For Sport Governance, and **do not require approval by community or operational governance**.
+Updates to the [organization](../../../overview/index.md) directory should be made to provide current information related to All In For Sport Governance, and **do not require approval by community or operational governance**.
 
 ## Policy Updates
 
-**Updates to the** [**Policies & Agreements**](broken-reference) **directory must be approved by a State Update Proposal** via Community Governance, or by _both_ Community Governance _and_ the DAO Advisory Group in the case of [changes to the operating agreement](./#changes-to-the-operating-agreement).
+**Updates to the [Policies](../../index.md) and [Agreements](../../../agreements/index.md) directories must be approved by a State Update Proposal** via Community Governance, or by _both_ Community Governance _and_ the DAO Advisory Group in the case of [changes to the operating agreement](#changes-to-the-operating-agreement).
 
-### Changes to the [Operating Agreement](../../../agreements/membership/#operating-agreement)
+### Changes to the [Operating Agreement](../../../agreements/membership/index.md#operating-agreement)
 
 The following policies govern changes made to the Trustless Unincorporated Nonprofit Association Agreement used by AIFS:
 
-1. (according to section 6.1) The DAO Advisory Group (Operational Governance) will be solely responsible for the interpretation of the Operating Agreement.&#x20;
+1. (according to section 6.1) The DAO Advisory Group (Operational Governance) will be solely responsible for the interpretation of the Operating Agreement.
 2. All DAO State Update Proposals must be reviewed by the DAO Advisory Group (or their delegate) to ensure that the proposed changes do not violate the terms of the TUNAA, disqualify the DAO's UNA status or challenge the limitation of liability for its members. Proposals in violation of the above may be vetoed.
 3. All changes to the operating agreement, including revocation, must originate from a [DAO State Update Proposal](../proposals/metagovernance.md) (via Community Governance).
 4. Any proposed DAO State Update which includes changes to, or revocation of, the Operating Agreement must be approved by the DAO Advisory Group (Operational Governance).
@@ -31,27 +30,27 @@ Governance proposals which do not serve the DAO's purpose as defined above may (
 
 #### Current Milestone
 
-The DAO (via Community Governance) will agree upon a measure of progress (a "Milestone") related to the development and success of the core protocol. The period of work related to each Milestone will be known as an "Epoch". The Epoch will end once the stated Milestone (including its accompanying [Goals](./#operational-goals)) is reached.
+The DAO (via Community Governance) will agree upon a measure of progress (a "Milestone") related to the development and success of the core protocol. The period of work related to each Milestone will be known as an "Epoch". The Epoch will end once the stated Milestone (including its accompanying [Goals](#operational-goals)) is reached.
 
-For each Epoch, a proposal will be made to Community Governance acknowledging the completion of the current Epoch and describing the next proposed Milestone. If the aforementioned proposal passes, the current Epoch ends and the next Epoch will begin (pending satisfaction of current obligations as described below). A DAO State Update will be made to reflect changes to the Current Milestone and [Operational Goals](./#operational-goals).
+For each Epoch, a proposal will be made to Community Governance acknowledging the completion of the current Epoch and describing the next proposed Milestone. If the aforementioned proposal passes, the current Epoch ends and the next Epoch will begin (pending satisfaction of current obligations as described below). A DAO State Update will be made to reflect changes to the Current Milestone and [Operational Goals](#operational-goals).
 
 All patronage capital, operational budgets or other treasury allocations related to previous Epochs must be disbursed prior to commencement of a new Epoch, if they have not been disbursed already. The new Epoch cannot commence (nor can any related DAO State Updates be made) until these obligations are satisfied.
 
 #### Operational Goals
 
-The DAO Advisory Group (via Operational Governance) will maintain a list of [goals ](../../../agreements/membership/operating-agreement.md#goals)which must be achieved in order to reach the current Milestone. These goals should be reflected within all project management interfaces and roadmaps, and in the "[Operating Agreement](../../../agreements/membership/operating-agreement.md#goals)" page of the DAO State.
+The DAO Advisory Group (via Operational Governance) will maintain a list of [goals](../../../agreements/membership/operating-agreement.md#goals) which must be achieved in order to reach the current Milestone. These goals should be reflected within all project management interfaces and roadmaps, and in the "[Operating Agreement](../../../agreements/membership/operating-agreement.md#goals)" page of the DAO State.
 
 Timely DAO State Updates must be made as changes to the Operational Goals are ratified by the DAO Advisory Group, which will determine its own process for managing goals.
 
 ## Archive Updates
 
-Timely updates to the [Archives](broken-reference) directory should be made as new activities occur, and **do not require approval by community or operational governance**.
+Timely updates to the [Archives](../../../archive/proposals/index.md) directory should be made as new activities occur, and **do not require approval by community or operational governance**.
 
 ### Treasury Approvals
 
-The [treasury approval archive](./#treasury-approvals) should be updated promptly when new transaction approvals are confirmed on-chain. The signer who initiates the transaction is responsible for updating the transaction registry and may delegate that task, on a per-case basis, to a member of the governance team with their consent.
+The [treasury approval archive](../../../archive/approvals/index.md) should be updated promptly when new transaction approvals are confirmed on-chain. The signer who initiates the transaction is responsible for updating the transaction registry and may delegate that task, on a per-case basis, to a member of the governance team with their consent.
 
-Treasury approval records must contain all details specified on the "[Treasury Approvals](../../../archive/approvals/)" page and should be formatted in a consistent and legible manner.
+Treasury approval records must contain all details specified on the "[Treasury Approvals](../../../archive/approvals/index.md)" page and should be formatted in a consistent and legible manner.
 
 ### DAO State Changes
 
@@ -61,7 +60,7 @@ State change records must contain all details specified on the "[DAO State Chang
 
 ### Governance Proposals
 
-All proposals submitted for vote by Community Governance must be recorded in the [Proposal Archive](../../../archive/proposals/). Proposals in the archive are sorted by Epoch. "[Epoch 0 proposals](../../../archive/proposals/epoch-0/)" are those proposals which were submitted prior to the adoption of cryptographic consensus and this DAO state repository.
+All proposals submitted for vote by Community Governance must be recorded in the [Proposal Archive](../../../archive/proposals/index.md). Proposals in the archive are sorted by Epoch. "[Epoch 0 proposals](../../../archive/proposals/epoch-0/index.md)" are those proposals which were submitted prior to the adoption of cryptographic consensus and this DAO state repository.
 
 All proposals accepted into the DAO state must comply with this State Update Policy and accompanying [State Update Proposal Standard](../proposals/metagovernance.md), or should be considered invalid (even if passed by Community Governance vote). The DAO Advisory Group will determine whether a proposal is compliant, and will clearly state their rationale and issue recommendations for compliance should any proposal be considered non-compliant. Proposals should be optimistically considered compliant unless a dispute is made within Operational Governance.
 
