@@ -1,15 +1,12 @@
 ---
-description: >-
-  Proposal to create a system for delegating operational authority within the
-  All In For Sport DAO.
+title: "AIFSIP-04: Establish Operational Governance Domain"
+description: Proposal to create a system for delegating operational authority within the All In For Sport DAO.
 ---
-
-# AIFSIP-04: Establish Operational Governance Domain
 
 **Proposed by**: Shannon Lanigan (shannonlanigan.eth)\
 **Authored by:** shannonlanigan.eth & rathermercurial.eth
 
-🗣️ [Discussion](https://discuss.allinforsport.org/discussion/1006308-aifsip04-delegation-of-dao-operational-authority)\
+🗣️ [Discussion](https://common.xyz/all-in-for-sport/discussion/1006308-aifsip04-delegation-of-dao-operational-authority)\
 ⚡ [Snapshot](https://snapshot.box/#/s:allinforsport.eth/proposal/0x1e7f810a37d57c2f1a0e6acb56893b81a9402f311a948fc863e52f486f5fb948)
 
 **Submitted:** May 7, 2025\
@@ -49,7 +46,7 @@ Implementation of AIFSIP-04 proceeds with the following key milestones and deadl
 
 All delegated authorities under this proposal expire 24 months after approval unless renewed through a new community governance proposal.
 
-For full details on policies governing the operational governance body and this relationship, [please visit the discussion thread](https://discuss.allinforsport.org/discussion/1006308-aifsip04-delegation-of-dao-operational-authority).
+For full details on policies governing the operational governance body and this relationship, [please visit the discussion thread](https://common.xyz/all-in-for-sport/discussion/1006308-aifsip04-delegation-of-dao-operational-authority).
 
 ***
 

@@ -1,20 +1,17 @@
 ---
-description: >-
-  Proposal to establish requirements for membership and guidelines for
-  participation in All In For Sport DAO
+title: "AIFSIP-02: Membership Requirements and Participation Guidelines"
+description: Proposal to establish requirements for membership and guidelines for participation in All In For Sport DAO.
 ---
-
-# AIFSIP-02: Membership Requirements and Participation Guidelines
 
 Proposed by: rathermercurial.eth, mbaldwin.eth, heenal.eth, igniter.eth, ShannyNFT
 
-🗣️ [Discussion](https://discuss.allinforsport.org/discussion/14135-aifsip02-membership-requirements-and-participation-guidelines)\
+🗣️ [Discussion](https://common.xyz/all-in-for-sport/discussion/14135-aifsip02-membership-requirements-and-participation-guidelines)\
 ⚡️ [Snapshot](https://snapshot.box/#/s:allinforsport.eth/proposal/0x8f6b32a309da19028568a03c69ba0ec34e511bcf20a65283ece6448d3bb1ec15)
 
 **Submitted:** Dec 7, 2023\
 **Result:** Passed ✅
 
-_This proposal is an amendment to the_ [_All In For Sport Membership Agreements_](https://state.allinforsport.org/policies/membership).
+_This proposal is an amendment to the_ [_All In For Sport Membership Agreements_](../../../agreements/membership/index.md).
 
 ### Summary
 
@@ -22,15 +19,15 @@ This proposal seeks to establish membership requirements for All In For Sport DA
 
 ### Membership Requirements
 
-We propose the addition of the following membership eligibility criteria to the [Membership Requirements](https://state.allinforsport.org/policies/membership#membership-requirements) section of the [AIFS Membership Agreements](https://state.allinforsport.org/policies/membership):
+We propose the addition of the following membership eligibility criteria to the [Membership Requirements](../../../agreements/membership/index.md#membership-requirements) section of the [AIFS Membership Agreements](../../../agreements/membership/index.md):
 
-* Members must be over the age of 18 years, and legally qualified to accept the [Membership Agreements](https://state.allinforsport.org/policies/membership).
+* Members must be over the age of 18 years, and legally qualified to accept the [Membership Agreements](../../../agreements/membership/index.md).
 * Prospective members will be required to acknowledge acceptance of all membership agreements and community guidelines prior to receiving a membership badge.
 * Members will obtain a Member Badge and hold it in a public Ethereum address.
 
 ### Community Guidelines
 
-We propose the addition of the following Community Guidelines to the [DAO State](https://state.allinforsport.org/). These guidelines have been co-created by the All In For Sport community to reflect the shared values and mutual commitments we adhere to in our participation in All In For Sport.
+We propose the addition of the following Community Guidelines to the [DAO State](https://github.com/All-In-For-Sport/governance). These guidelines have been co-created by the All In For Sport community to reflect the shared values and mutual commitments we adhere to in our participation in All In For Sport.
 
 #### Shared Values
 
@@ -96,7 +93,7 @@ This code of conduct documentation draws from the inspiration of Annalee Flower 
 
 * The policies put forth in this proposal will be ratified and included in the DAO State.
 * Requirements and guidelines for participation will be posted in all group communication channels.
-* A new membership badge contract will be chosen, and will include a "Member" badge to serve the governance role of "Cryptographic Units" (voting tokens) as defined in the [Operating Agreement](https://state.allinforsport.org/policies/membership/operating-agreement).
+* A new membership badge contract will be chosen, and will include a "Member" badge to serve the governance role of "Cryptographic Units" (voting tokens) as defined in the [Operating Agreement](../../../agreements/membership/operating-agreement.md).
 * All current members of the Discord and Telegram chat groups will be offered an opportunity to claim a Member badge.
 * Interactive, self-service onboarding quests will be created to assist new participants in understanding and fulfilling all requirements and guidelines prior to joining the DAO.
 
@@ -104,3 +101,15 @@ This code of conduct documentation draws from the inspiration of Annalee Flower 
 
 **Votes:** 6 Yes, 0 No\
 **Result:** Passed
+
+### 🏗️ Governance State Changes
+
+Changes to the AIFS governance state were made as a result of this proposal and included in [Pull Request #1: AIFSIP-02: Membership Requirements and Participation Guidelines](https://github.com/All-In-For-Sport/governance/pull/1).
+
+* [Add AIFSIP-02 to the Proposal Archive](https://github.com/All-In-For-Sport/governance/pull/1/commits/18d15c2ac9953cf2b3c7d30ed5ceacad117231d9)
+* [Add Membership Requirements to Membership Agreements page](https://github.com/All-In-For-Sport/governance/pull/1/commits/63d68ad23e5f8051c9d5ee65428a80798511fe2f)
+* [Add Community Guidelines](https://github.com/All-In-For-Sport/governance/pull/1/commits/833d946bc21027ae50044d8dc6f7653525eada0b)
+* [Update Table of Contents](https://github.com/All-In-For-Sport/governance/pull/1/commits/857e6a01db20d48fb8971eb751d19ca515233327)
+* [Add Commit Links](https://github.com/All-In-For-Sport/governance/pull/1/commits/e5abc4aba5eeef414c0163627631ee72546ff636)
+* [Prune content](https://github.com/All-In-For-Sport/governance/pull/1/commits/9cb230f364d089f0607ceffdad74bc555352f185) and [add commitment to accountability](https://github.com/All-In-For-Sport/governance/pull/1/commits/39849a2ff600c53ba145d7204034580e9bb28e64) (to credit MBaldwin)
+* Add vote outcome & PR links
