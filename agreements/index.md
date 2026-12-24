@@ -1,8 +1,7 @@
 ---
-description: '"An index of all agreements across AIFS''s multicameral governance domains."'
+title: 🤝 Agreement Registry
+description: An index of all agreements across AIFS's multicameral governance domains.
 ---
-
-# 🤝 Agreement Registry
 
 This registry contains all active agreements that govern participation in All In For Sport DAO. Different agreements may apply to different roles and contexts within the DAO, with membership agreements being the baseline for all members.
 
@@ -24,15 +23,15 @@ The TUNAA does not govern other governance domains such as Operational Governanc
 
 By participating in Community Governance and/or holding membership tokens ("badges"), you signal your consent to this agreement as it applies to the Community Governance domain.
 
-* Operating Agreement - Outlines the purpose, goals, and legal structure of Community Governance within AIFS
+* [Operating Agreement](membership/operating-agreement.md) - Outlines the purpose, goals, and legal structure of Community Governance within AIFS
 
 ### Membership Agreements
 
 Agreements governing the requirements and expectations for DAO membership:
 
-* Membership Requirements - Eligibility criteria for DAO membership
-* Shared Values - The values to which all members hold themselves in fulfilling AIFS's purpose
-* Commitment to Accountability - Guidelines for respectful and constructive participation
+* [Membership Requirements](membership/index.md#membership-requirements) - Eligibility criteria for DAO membership
+* [Shared Values](values.md) - The values to which all members hold themselves in fulfilling AIFS's purpose
+* [Commitment to Accountability](membership/conduct.md) - Guidelines for respectful and constructive participation
 
 ### Agreement Updates
 

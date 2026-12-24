@@ -1,4 +1,7 @@
-# Shared Values
+---
+title: Shared Values
+description: The values All In For Sport members hold themselves to.
+---
 
 These are the values to which we hold ourselves in our fulfillment of All In For Sport's purpose, in our participation in the DAO and its community, and in collaboration with partners, allies and others with whom we share space.
 
