@@ -1,4 +1,7 @@
-# Unlocking Capital & Tech for Grassroots Sport
+---
+title: Unlocking Capital & Tech for Grassroots Sport
+description: A multi-organizational pilot exploring blockchain and cryptocurrency solutions to funding and governance challenges, with a focus on women's sports in Somaliland.
+---
 
 **Group Name:**
 

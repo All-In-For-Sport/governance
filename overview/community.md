@@ -1,8 +1,7 @@
 ---
+title: Community Governance
 description: The current state of community governance at All In For Sport DAO
 ---
-
-# Community Governance
 
 This page describes how community members participate in governing All In For Sport. As one of the two houses in AIFS's governance structure, Community Governance focuses on protecting our purpose, overseeing treasury decisions, and stewarding the agreements which unite our community.
 
@@ -23,7 +22,7 @@ We do this by:
 
 ## Common Practices
 
-Our community is made up of members who hold non-transferable membership badges. Anyone agrees to our membership agreements can join. We're committed to non-discrimination and welcome diverse participation from anyone aligned with our shared values.
+Our community is made up of members who hold non-transferable membership badges. Anyone who agrees to our membership agreements can join. We're committed to non-discrimination and welcome diverse participation from anyone aligned with our shared values.
 
 Important to know:
 
@@ -44,27 +43,21 @@ Our governance process is designed to be accessible and transparent:
    * Voting happens on [Snapshot](https://snapshot.org/#/allinforsport.eth) with clear thresholds for passage
    * Approved changes are implemented and documented
 
-For details on proposal requirements and voting thresholds, check out our proposal standards and voting policies.
+For details on proposal requirements and voting thresholds, check out our [proposal standards](../policies/governance/proposals/index.md) and [voting policies](../policies/governance/voting.md).
 
 ### Our Governance Infrastructure
 
-### [Discussion Forum](https://discuss.allinforsport.org/)
+### [Discussion Forum](https://common.xyz/all-in-for-sport)
 
-Discussions around All In For Sport governance, including new proposals, are hosted on [Commonwealth](https://commonwealth.im/). All DAO members are encouraged to constructively participate in governance discussions:
+Discussions around All In For Sport governance, including new proposals, are hosted on [Commonwealth](https://common.xyz/). All DAO members are encouraged to constructively participate in governance discussions.
 
-{% embed url="https://discuss.allinforsport.org" %}
-
-### [Voting Space (Snapshot)](https://vote.allinforsport.org/)
+### [Voting Space (Snapshot)](https://snapshot.org/#/allinforsport.eth)
 
 All In For Sport uses [Snapshot](https://snapshot.org/#/) to record votes for all official matters of the DAO. Members are encouraged to join our voting space to cast their vote on active proposals.
 
-{% embed url="https://vote.allinforsport.org/" %}
-Alternate URL: [https://snapshot.org/#/allinforsport.eth](https://snapshot.org/#/allinforsport.eth)
-{% endembed %}
-
 ### Designated Smart Contracts
 
-All In For Sport uses [Polygon](https://polygonscan.com/) as its primary home network for governance and membership tokens. Other networks, such as Ethereum Mainnnet, may be used as needed.
+All In For Sport uses [Polygon](https://polygonscan.com/) as its primary home network for governance and membership tokens. Other networks, such as Ethereum Mainnet, may be used as needed.
 
 ### Treasury Multisig Contract (Safe)
 
