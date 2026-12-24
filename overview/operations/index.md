@@ -1,8 +1,7 @@
 ---
+title: Operational Governance
 description: The current state of operational governance at All In For Sport DAO
 ---
-
-# Operational Governance
 
 Operational Governance functions through the AIFS Operations Group, which coordinates autonomous cells and manages shared operational resources.
 
@@ -46,7 +45,7 @@ The operational governance structure is supported by:
 
 #### Documentation and Policies
 
-Operational policies and procedures are documented in the Operational Policies section of the DAO State. These include guidelines for cell formation, financial management, and compliance with community agreements.
+Operational policies and procedures are documented in the [Operational Policies](../../policies/operational/index.md) section of the DAO State. These include guidelines for cell formation, financial management, and compliance with community agreements.
 
 ### Decision-Making
 
