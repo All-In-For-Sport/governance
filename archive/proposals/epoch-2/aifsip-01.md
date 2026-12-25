@@ -1,6 +1,11 @@
 ---
 title: "AIFSIP-01: Adopt Initial Governance State"
 description: Proposal by the governance CELL to adopt the initial DAO state, multisig safe, voting space, discussion forum and membership badges for ongoing use as AIFS core infrastructure.
+number: AIFSIP-01
+submitted: 2023-03-16
+result: Passed
+votes: 6 Yes, 1 Abstain
+snapshot: https://snapshot.org/#/allinforsport.eth/proposal/0xf370703e0a4a0aec0921f9cb1335dacbfd0a78877afb22875a992de32893947b
 ---
 
 🗣️ [Commonwealth](https://common.xyz/all-in-for-sport/discussion/10346-aifsip01-adopt-initial-governance-state)\

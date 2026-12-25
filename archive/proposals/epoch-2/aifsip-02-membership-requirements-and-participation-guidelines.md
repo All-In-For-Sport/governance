@@ -1,6 +1,11 @@
 ---
 title: "AIFSIP-02: Membership Requirements and Participation Guidelines"
 description: Proposal to establish requirements for membership and guidelines for participation in All In For Sport DAO.
+number: AIFSIP-02
+submitted: 2023-12-07
+result: Passed
+votes: 6 Yes, 0 No
+snapshot: https://snapshot.box/#/s:allinforsport.eth/proposal/0x8f6b32a309da19028568a03c69ba0ec34e511bcf20a65283ece6448d3bb1ec15
 ---
 
 Proposed by: rathermercurial.eth, mbaldwin.eth, heenal.eth, igniter.eth, ShannyNFT

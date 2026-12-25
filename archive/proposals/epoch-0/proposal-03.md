@@ -1,6 +1,8 @@
 ---
 title: "Proposal 03: Implement governance structure for AIFS"
 description: Proposal by yeoro.eth to implement a preliminary governance structure for AIFS
+number: Proposal 03
+submitted: 2022-11-28
 ---
 
 Proposed by: @Rowan
