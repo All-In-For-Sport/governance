@@ -1,6 +1,10 @@
 ---
 title: "Proposal 02: Set up a Partnerships Team"
 description: Proposal by @Shanny_NFT#4955 to establish a partnerships working group within AIFS.
+number: Proposal 02
+submitted: 2022-11-02
+result: Passed
+votes: "🖐️: 5"
 ---
 
 **Proposed by:** @Shanny\_NFT#4955

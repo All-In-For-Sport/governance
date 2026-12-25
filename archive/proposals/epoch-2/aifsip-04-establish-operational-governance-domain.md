@@ -1,6 +1,11 @@
 ---
 title: "AIFSIP-04: Establish Operational Governance Domain"
 description: Proposal to create a system for delegating operational authority within the All In For Sport DAO.
+number: AIFSIP-04
+submitted: 2025-05-07
+result: Passed
+votes: 6 For, 0 Against
+snapshot: https://snapshot.box/#/s:allinforsport.eth/proposal/0x1e7f810a37d57c2f1a0e6acb56893b81a9402f311a948fc863e52f486f5fb948
 ---
 
 **Proposed by**: Shannon Lanigan (shannonlanigan.eth)\

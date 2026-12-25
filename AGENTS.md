@@ -21,6 +21,7 @@ Every `.md` file in a folder is a page, at the address of its path: `policies/go
 ## Rules
 
 - Every published file starts with YAML front matter that has a `title`, and a `description` where it helps. If one has no title, the server keeps the last good set of documents and shows the error on its status page.
+- An archived proposal's front matter also has its `number`, the date it was `submitted` (`2025-05-07`) and, once it was voted on, its `result` and `votes`. Add a `snapshot` link when the vote was on Snapshot. The site lists proposals from these fields, so copy them from the proposal's own text.
 - Don't change the wording of an agreement, a policy or an archived proposal unless the task asks for it. `policies/governance/state/index.md` says which changes need a proposal and how changes are split. A person reviews every change before it merges.
 - Use plain Markdown that reads the same on GitHub and on the site: no GitBook blocks, no MDX, no HTML tables.
 - Link to other documents with relative paths to the file, such as `../policies/index.md`. The site turns them into page addresses.

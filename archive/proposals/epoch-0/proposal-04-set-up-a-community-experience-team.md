@@ -1,6 +1,10 @@
 ---
 title: "Proposal 04: Set up a Community Experience Team"
 description: Proposal by heenal.eth to set up a community experience team within AIFS
+number: Proposal 04
+submitted: 2023-01-23
+result: Passed
+votes: "3: 2 votes, 4: 1 vote, 5: 6 votes"
 ---
 
 Proposed by: heenal.eth

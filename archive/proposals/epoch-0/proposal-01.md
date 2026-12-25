@@ -1,6 +1,10 @@
 ---
 title: "Proposal 01: Setup a Governance Team"
 description: A proposal by @Rowan to establish a governance working group within AIFS.
+number: Proposal 01
+submitted: 2022-11-02
+result: Passed
+votes: "🖐️: 5"
 ---
 
 **Proposed by:** @Rowan (yeoro.eth)
